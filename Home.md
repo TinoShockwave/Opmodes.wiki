@@ -1,0 +1,1 @@
+# This is the wiki for the Opmodes. To view the documentation, go to the docs folder [here](https://github.com/TinoShockwave/Opmodes/tree/master/doc). To ask questions, go [here](http://ftcforum.usfirst.org/forumdisplay.php?156-FTC-Technology).
